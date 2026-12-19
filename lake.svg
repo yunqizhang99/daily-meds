@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" fill="none">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d5eee7"/><stop offset=".84" stop-color="#fff3d8"/></linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#b8dfd3"/><stop offset="1" stop-color="#e5f3ea"/></linearGradient>
+  <linearGradient id="hill"><stop stop-color="#74b8aa"/><stop offset="1" stop-color="#318676"/></linearGradient>
+ </defs>
+ <path fill="url(#sky)" d="M0 0H720V260H0z"/>
+ <circle cx="504" cy="91" r="47" fill="#ffb46f"/>
+ <path d="M458 84h-96m58 10h-91m279-32h-92m121-8h-66" stroke="#fffae9" stroke-width="5" stroke-linecap="round" opacity=".84"/>
+ <path fill="#c5dfcd" d="M0 130Q90 44 162 86T286 121Q345 80 402 106T465 119Q507 99 569 121T720 76V179H0"/>
+ <path fill="#94c8b9" d="M0 65Q63 51 147 111T294 135Q342 113 401 146T514 142Q590 113 640 69L720 38V179H0"/>
+ <path d="M0 156H720V260H0z" fill="url(#water)"/>
+ <path d="M460 167h88m-65 8h45m-72 13h56m13 0h22m-64 13h61m-28 11h-48m21 14h26" stroke="#fff4d4" stroke-width="5" stroke-linecap="round"/>
+ <path fill="url(#hill)" d="M720 79Q680 84 632 111Q579 143 538 142L470 159H720M0 100Q45 105 108 137T232 159H0"/>
+ <g fill="#21685d">
+ <path d="M613 134l3-50h22l3 50m-15-96h2l2 32h-6z"/>
+ <path id="roof" d="M627 56q-5 9-20 8 4 5 20 5t20-5q-14 1-20-8m0 12q-10 8-23 7 3 6 23 6t23-6q-13 1-23-7m0 12q-9 7-26 7 7 5 26 5t26-5q-17 0-26-7m0 12q-10 7-28 7 4 6 28 6t28-6q-20 0-28-7m0 12q-11 8-30 8 4 6 30 6t30-6q-18 0-30-8"/>
+ <path d="M618 86V66h18v20zM720 116q-33-15-71 5-32-4-57 14-31 2-55 18h183"/>
+ </g>
+ <path d="M628 71v2m0 10v2m0 10v3m0 9v4m0 10v6" stroke="#e3eace" stroke-width="4"/>
+ <path d="M32 192Q135 165 231 184T374 180m179-6h129m-630 36h192m-140 13h38m146-25h61m227 34h105" stroke="#7ebdaf" stroke-width="3" stroke-linecap="round" opacity=".66"/>
+ <g stroke="#24685c" stroke-width="3" stroke-linecap="round"><path d="M244 56q10 0 15 9 3-9 14-10m10-16q8 0 12 6 3-7 11-8m-4 30q7-1 10 5 1-5 9-6"/></g>
+ <path d="M-4 168q102 0 169-19 56-17 108 0 68 20 153 19v10H267a43 30 0 0 0-86 0H-4z" fill="#448f7f" fill-rule="evenodd"/>
+ <path d="M0 163q105 0 165-20 56-18 108 0 69 20 155 20" stroke="#276d60" stroke-width="3"/>
+ <path d="M0 245q89-32 211-6l101 21H0m720-69q-40-12-76 9-29 3-55 28l-96 32h227" fill="#549e8a"/>
+ <path d="M720 213q-30-14-72 6l-81 41h153M0 228q30-33 63-5 47-2 63 12 53-4 79 25H0" fill="#217865"/>
+</svg>
